@@ -1,8 +1,11 @@
-## Feature Strings
+OpenType features that need to be applied during shaping by Harfbuzz can be specified as a list of comma-separated strings. Details of the format are given below.
 
-[Registered features in OpenType spec](http://www.microsoft.com/typography/otspec/featurelist.htm)
+#### References
+* [Registered features in OpenType spec](http://www.microsoft.com/typography/otspec/featurelist.htm)
 
 #### From Harfbuzz documentation
+
+Here is the Harfbuzz documentation for specifying feature strings, taken from the help output of the `hb-shape` tool.
 
 ```
     Features can be enabled or disabled, either globally or limited to
@@ -41,6 +44,8 @@
 ```
 
 #### From CSS Font 
+
+As mentioned above _“All valid CSS font-feature-settings values other than 'normal' and 'inherited' are also accepted”_. Shown below is a sample CSS document containing some examples.
 
 ```css
 /* use small-cap alternate glyphs */
