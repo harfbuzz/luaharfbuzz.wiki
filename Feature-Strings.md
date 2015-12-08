@@ -1,7 +1,10 @@
-OpenType features that need to be applied during shaping by Harfbuzz can be specified as a list of comma-separated strings in _luaharfbuzz_. Details of the format are given below.
+You can specify OpenType features to be applied during shaping when calling [harfbuzz.shape](http://deepakjois.github.io/luaharfbuzz/api/#shape) like this:
 
-#### References
-* [Registered features in OpenType spec](http://www.microsoft.com/typography/otspec/featurelist.htm)
+```lua
+harfbuzz.shape(amiri_font, buf, { script = "latn", lang = "eng", direction = "ltr", features = "feature1,feature2,feature3" })
+```
+
+Here, _feature1,feature2,feature3_ is a list of comma-separated feature strings in _luaharfbuzz_. The format of the feature strings is given in the sections below.
 
 #### From Harfbuzz documentation
 
@@ -75,3 +78,7 @@ td.tabular { font-feature-settings: "tnum"; }
   font-feature-settings: "ss07";
 }
 ```
+
+#### References
+* [Registered features in OpenType spec](http://www.microsoft.com/typography/otspec/featurelist.htm)
+
