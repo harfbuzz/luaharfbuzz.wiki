@@ -1,7 +1,7 @@
 You can specify OpenType features to be applied during shaping when calling [harfbuzz.shape](http://deepakjois.github.io/luaharfbuzz/api/#shape) like this:
 
 ```lua
-harfbuzz.shape(amiri_font, 
+harfbuzz.shape(font, 
   buf,
   { 
     script = "latn", 
