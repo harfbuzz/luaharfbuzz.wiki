@@ -1,4 +1,4 @@
-OpenType features that need to be applied during shaping by Harfbuzz can be specified as a list of comma-separated strings. Details of the format are given below.
+OpenType features that need to be applied during shaping by Harfbuzz can be specified as a list of comma-separated strings in _luaharfbuzz_. Details of the format are given below.
 
 #### References
 * [Registered features in OpenType spec](http://www.microsoft.com/typography/otspec/featurelist.htm)
