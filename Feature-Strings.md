@@ -1,10 +1,17 @@
 You can specify OpenType features to be applied during shaping when calling [harfbuzz.shape](http://deepakjois.github.io/luaharfbuzz/api/#shape) like this:
 
 ```lua
-harfbuzz.shape(amiri_font, buf, { script = "latn", lang = "eng", direction = "ltr", features = "feature1,feature2,feature3" })
+harfbuzz.shape(amiri_font, 
+  buf,
+  { 
+    script = "latn", 
+    lang = "eng", 
+    direction = "ltr", 
+    features = "feature1,feature2,feature3"
+  })
 ```
 
-Here, _feature1,feature2,feature3_ is a list of comma-separated feature strings in _luaharfbuzz_. The format of the feature strings is given in the sections below.
+Here, _feature1,feature2,feature3_ is a list of comma-separated feature strings. The format of the feature strings is given in the sections below.
 
 #### From Harfbuzz documentation
 
