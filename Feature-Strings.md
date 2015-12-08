@@ -1,5 +1,3 @@
-# _luaharfbuzz_ Documentation
-
 ## Feature Strings
 
 [Registered features in OpenType spec](http://www.microsoft.com/typography/otspec/featurelist.htm)
