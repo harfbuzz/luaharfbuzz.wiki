@@ -1,4 +1,4 @@
-
+### Table of Contents
 * [Introduction](#introduction)
 * [Harfbuzz Documenation](#harfbuzz-documentation)
 * [_luaharfbuzz_ documentation](#luaharfbuzz-documentation)
