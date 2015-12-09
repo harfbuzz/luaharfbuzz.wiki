@@ -1,3 +1,11 @@
+
+* [Introduction](#introduction)
+* [Harfbuzz Documenation](#harfbuzz-documentation)
+* [_luaharfbuzz_ documentation](#luaharfbuzz-documentation)
+* [Projects using _luaharfbuzz_](#projects-using-lua-harfbuzz)
+* [API Coverage and Adding Additional APIs](#api-coverage-and-adding-additional-apis)
+
+### Introduction
 [HarfBuzz] is an OpenType text shaping engine. It is used in software like Qt, Pango, Firefox, Chromium, XeTeX and LibreOffice.
 
 [Harfbuzz]:http://harfbuzz.org
