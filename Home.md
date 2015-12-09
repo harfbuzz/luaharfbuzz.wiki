@@ -17,7 +17,6 @@ To get started from the very basics, you can try the [harfbuzz-tutorial](https:/
 _luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it is necessary that you have some background in Harfbuzz first. You can refer to the following sources for _luaharfbuzz_ specific documentation:
 
 * [API Docs](http://deepakjois.github.io/luaharfbuzz/api/)
-* [API Coverage Status](https://github.com/deepakjois/luaharfbuzz/blob/master/status/done.txt): list of all Harfbuzz API methods wrapped by _luaharfbuzz_ so far. If you need to wrap any additional methods or types, [file an issue](https://github.com/deepakjois/luaharfbuzz/issues/new), or send a pull request.
 * Files in the [examples] folder of the source tree.
 * The [specs], which contain a comprehensive overview of the methods and types that have been wrapped so far.
 
@@ -29,3 +28,6 @@ _luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it 
 
 [lua-harfbuzz-luatex]:https://github.com/michal-h21/luaharfbuzz-luatex-test
 
+### API Coverage and Adding Additional APIs
+
+[API Coverage Status](https://github.com/deepakjois/luaharfbuzz/blob/master/status/done.txt) file contains a list of all Harfbuzz API methods wrapped by _luaharfbuzz_ so far. If you need to wrap any additional methods or types, [file an issue](https://github.com/deepakjois/luaharfbuzz/issues/new), or send a pull request.
