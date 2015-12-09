@@ -1,1 +1,27 @@
-_luaharfbuzz_
+[HarfBuzz] is an OpenType text shaping engine. It is used in software like Qt, Pango, Firefox, Chromium, XeTeX and LibreOffice.
+
+[Harfbuzz]:http://harfbuzz.org
+
+_luaharfbuzz_ provides Lua bindings for Harfbuzz. It aims to provide a set of lightweight wrappers around the types and functions exposed by the Harfbuzz API. The idea is to stick closely to the API semantics of the original API, but also provide Lua-friendly idioms like optional arguments etc. Wherever possible, helper methods are provided as an addition, without violating the original API semantics.
+
+### Harfbuzz documentation
+Documentation for Harfbuzz is hard to come by. It is spread between the [code][harfbuzz-github], the [wiki][harfbuzz-wiki] and the [mailing list archives][harfbuzz-mailing-list-archives]. There is no definitive source. It is recommended that you go through the resources on the wiki, and then read the comments in the source header files. After that, get on the mailing list and ask questions.
+
+[harfbuzz-github]:https://github.com/behdad/harfbuzz
+[harfbuzz-wiki]:https://github.com/behdad/harfbuzz/wiki
+[harfbuzz-mailing-list-archives]:http://lists.freedesktop.org/archives/harfbuzz/
+
+To get started from the very basics, you can try the [harfbuzz-tutorial](https://github.com/behdad/harfbuzz-tutorial), along with the [walkthough accompanying that](http://booki.flossmanuals.net/text-layout-with-harfbuzz/_draft/_v/1.0/hello-world-example-walkthrough/).
+
+### _luaharfbuzz_ documentation
+_luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it is necessary that you have some background in Harfbuzz first. You can refer to the following sources for _luaharfbuzz_ specific documentation:
+
+* [API Docs](http://deepakjois.github.io/luaharfbuzz/api/)
+* [API Coverage Status](https://github.com/deepakjois/luaharfbuzz/blob/master/status/done.txt): list of all Harfbuzz API methods wrapped by _luaharfbuzz_ so far. If you need to wrap any additional methods or types, [file an issue](https://github.com/deepakjois/luaharfbuzz/issues/new), or send a pull request.
+* Files in the [examples] folder of the source tree.
+* The [specs], which contain a comprehensive overview of the methods and types that have been wrapped so far.
+
+[specs]:https://github.com/deepakjois/luaharfbuzz/tree/master/spec
+[examples]:https://github.com/deepakjois/luaharfbuzz/tree/master/examples
+
+
