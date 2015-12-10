@@ -2,7 +2,7 @@
 * [Introduction](#introduction)
 * [Harfbuzz Documenation](#harfbuzz-documentation)
 * [_luaharfbuzz_ documentation](#luaharfbuzz-documentation)
-* [Projects using _luaharfbuzz_](#projects-using-lua-harfbuzz)
+* [Projects using _luaharfbuzz_](#projects-using-luaharfbuzz)
 * [API Coverage and Adding Additional APIs](#api-coverage-and-adding-additional-apis)
 
 ### Introduction
