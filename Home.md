@@ -13,16 +13,16 @@
 _luaharfbuzz_ provides Lua bindings for Harfbuzz. It aims to provide a set of lightweight wrappers around the types and functions exposed by the Harfbuzz API. The idea is to stick closely to the API semantics of the original API, but also provide Lua-friendly idioms like optional arguments etc. Wherever possible, helper methods are provided as an addition, without violating the original API semantics.
 
 ### Harfbuzz documentation
-Documentation for Harfbuzz is hard to come by. There is no definitive source for it. Information is spread over the [code][harfbuzz-github], the [wiki][harfbuzz-wiki] and the [mailing list archives][harfbuzz-mailing-list-archives].
+Documentation for Harfbuzz is hard to come by. There is no definitive source for it. Information is spread over the [codebase][harfbuzz-github], the [wiki][harfbuzz-wiki] and the [mailing list archives][harfbuzz-mailing-list-archives].
 
 [harfbuzz-github]:https://github.com/behdad/harfbuzz
 [harfbuzz-wiki]:https://github.com/behdad/harfbuzz/wiki
 [harfbuzz-mailing-list-archives]:http://lists.freedesktop.org/archives/harfbuzz/
 
-To get started from the very basics, you can try the [harfbuzz-tutorial](https://github.com/behdad/harfbuzz-tutorial), along with the [walkthough accompanying that](http://booki.flossmanuals.net/text-layout-with-harfbuzz/_draft/_v/1.0/hello-world-example-walkthrough/). It is recommended that you go through the resources on the wiki, and then read the comments in the source files. After that, get on the mailing list and ask questions.
+To get started from the very basics, try the [harfbuzz-tutorial](https://github.com/behdad/harfbuzz-tutorial), along with the [walkthough accompanying that](http://booki.flossmanuals.net/text-layout-with-harfbuzz/_draft/_v/1.0/hello-world-example-walkthrough/). It is recommended to go through the resources on the wiki, and then read the comments in the source files. After that, get on the mailing list and ask questions.
 
 ### _luaharfbuzz_ documentation
-_luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it is necessary that you have some background in Harfbuzz first. You can refer to the following sources for _luaharfbuzz_ specific documentation:
+_luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it is necessary to have some background in Harfbuzz first. Refer to the following sources for _luaharfbuzz_ specific documentation:
 
 * [API Docs](http://deepakjois.github.io/luaharfbuzz/api/)
 * Files in the [examples] folder of the source tree.
