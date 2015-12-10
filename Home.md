@@ -34,7 +34,7 @@ _luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it 
 ### Projects using _luaharfbuzz_
 * Michal Hoftich’s experimental project [integrating luaharfbuzz with LuaTeX][lua-harfbuzz-luatex].
 
-[lua-harfbuzz-luatex]:https://github.com/michal-h21/luaharfbuzz-luatex-test
+[lua-harfbuzz-luatex]:https://github.com/michal-h21/luatex-harfbuzz-shaper
 
 ### API Coverage and Adding Additional APIs
 
