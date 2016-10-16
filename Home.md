@@ -25,7 +25,7 @@ To get started from the very basics, try the [harfbuzz-tutorial](https://github.
 ### _luaharfbuzz_ documentation
 _luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it is necessary to have some background in Harfbuzz first. Refer to the following sources for _luaharfbuzz_ specific documentation:
 
-* [API Docs](http://deepakjois.github.io/luaharfbuzz/api/)
+* [API Docs](http://deepakjois.github.io/luaharfbuzz/)
 * Files in the [examples] folder of the source tree.
 * The [specs], which contain a comprehensive overview of the methods and types that have been wrapped so far.
 
