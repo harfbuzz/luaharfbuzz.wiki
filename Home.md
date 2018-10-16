@@ -25,12 +25,12 @@ To get started from the very basics, try the [harfbuzz-tutorial](https://github.
 ### _luaharfbuzz_ documentation
 _luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it is necessary to have some background in Harfbuzz first. Refer to the following sources for _luaharfbuzz_ specific documentation:
 
-* [API Docs](http://deepakjois.github.io/luaharfbuzz/)
+* [API Docs](http://ufytex.github.io/luaharfbuzz/)
 * Files in the [examples] folder of the source tree.
 * The [specs], which contain a comprehensive overview of the methods and types that have been wrapped so far.
 
-[specs]:https://github.com/deepakjois/luaharfbuzz/tree/master/spec
-[examples]:https://github.com/deepakjois/luaharfbuzz/tree/master/examples
+[specs]:https://github.com/ufyTeX/luaharfbuzz/tree/master/spec
+[examples]:https://github.com/ufyTeX/luaharfbuzz/tree/master/examples
 
 ### Projects using _luaharfbuzz_
 * Michal Hoftich’s experimental project [integrating _luaharfbuzz_ with LuaTeX][lua-harfbuzz-luatex].
@@ -39,4 +39,4 @@ _luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it 
 
 ### API Coverage and Adding Additional APIs
 
-[API Coverage Status](https://github.com/deepakjois/luaharfbuzz/blob/master/status/done.txt) file contains a list of all Harfbuzz API methods wrapped by _luaharfbuzz_ so far. If you need to wrap any additional methods or types, [file an issue](https://github.com/deepakjois/luaharfbuzz/issues/new), or send a pull request.
+[API Coverage Status](https://github.com/ufyTeX/luaharfbuzz/blob/master/status/done.txt) file contains a list of all Harfbuzz API methods wrapped by _luaharfbuzz_ so far. If you need to wrap any additional methods or types, [file an issue](https://github.com/ufyTeX/luaharfbuzz/issues/new), or send a pull request.
