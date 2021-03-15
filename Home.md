@@ -32,11 +32,6 @@ _luaharfbuzz_ does not do much beyond wrapping the original Harfbuzz API. So it 
 [specs]:https://github.com/ufyTeX/luaharfbuzz/tree/master/spec
 [examples]:https://github.com/ufyTeX/luaharfbuzz/tree/master/examples
 
-### Projects using _luaharfbuzz_
-* [HarfTeX](https://github.com/khaledhosny/harftex)
-* Michal Hoftich’s experimental project [integrating _luaharfbuzz_ with LuaTeX][lua-harfbuzz-luatex].
-
-[lua-harfbuzz-luatex]:https://github.com/michal-h21/luatex-harfbuzz-shaper
 
 ### API Coverage and Adding Additional APIs
 
